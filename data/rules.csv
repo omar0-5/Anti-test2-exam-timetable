@@ -1,0 +1,6 @@
+before,after
+# Lab exams come after the theory exam of the same course.
+CS101,CS103
+CS201,CS202
+# The department wants Algorithms after Data Structures.
+CS201,CS301
